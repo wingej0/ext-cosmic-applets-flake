@@ -8,6 +8,7 @@ The following applets for the Cosmic Desktop are packaged here:
 - [cosmic-ext-applet-emoji-selector](https://github.com/bGVia3VjaGVu/cosmic-ext-applet-emoji-selector)   
 - [cosmic-ext-applet-logomenu](https://github.com/cosmic-utils/cosmic-ext-applet-logomenu)   
 - [cosmic-ext-applet-weather](https://github.com/cosmic-utils/cosmic-ext-applet-weather)   
+- [glyphie](https://github.com/lkbddh/glyphie) (emoji picker app; bind `glyphie` to a shortcut)   
 - [cosmic\_ext\_bg\_theme](https://github.com/wash2/cosmic_ext_bg_theme)   
 - [minimon-applet](https://github.com/cosmic-utils/minimon-applet)   
 - [signpost](https://github.com/lkbddh/Signpost)   

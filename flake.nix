@@ -28,6 +28,7 @@
         cosmic-ext-bg-theme = callPackage "cosmic-ext-bg-theme";
         cosmic-ext-applet-logomenu = callPackage "cosmic-ext-applet-logomenu";
         signpost = callPackage "signpost";
+        glyphie = callPackage "glyphie";
       };
     });
   in {

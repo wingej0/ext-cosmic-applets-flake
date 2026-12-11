@@ -40,6 +40,14 @@ rustPlatform.buildRustPackage {
     "target/${stdenv.hostPlatform.rust.cargoShortTarget}/release/cosmic-ext-logomenu-settings"
   ];
 
+  # The applet's build.rs writes its generated .desktop and metainfo files to
+  # <target dir>/xdgen. Without CARGO_TARGET_DIR it takes the target dir from
+  # OUT_DIR, which with nix's --target build is target/<triple>, so the files
+  # miss the target/xdgen path the justfile installs from.
+  preBuild = ''
+    export CARGO_TARGET_DIR="$PWD/target"
+  '';
+
   # The applet launches the settings app by name, so make sure it can find it
   preFixup = ''
     libcosmicAppWrapperArgs+=(--prefix PATH : "$out/bin")

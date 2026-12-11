@@ -9,16 +9,16 @@
 }:
 rustPlatform.buildRustPackage {
   pname = "minimon-applet";
-  version = "unstable-2026-09-28";
+  version = "unstable-2026-12-07";
 
   src = fetchFromGitHub {
     owner = "cosmic-utils";
     repo = "minimon-applet";
-    rev = "f6391986d0315f403c8cf5d52292ebb7f526ad2e";
-    hash = "sha256-+teqHvFiN2fKOgfABlXFPj2nqGrReTJmEeK/aAqNCnI=";
+    rev = "b0203627f6d1bb025263722dc14b064a301b10d8";
+    hash = "sha256-PwezP7GhCZhsBJO2GBw1SrYxzFzVAa/y+v/vlow8C4U=";
   };
 
-  cargoHash = "sha256-4XzEYL65xrWOjxjd6x/7nPzzvp78UiWNqLmxJ8ouZMA="; 
+  cargoHash = "sha256-XVYCgKBwskuPljwexDNu0atBypyjs3GZaptlW5l7dSo="; 
 
   nativeBuildInputs = [
     libcosmicAppHook

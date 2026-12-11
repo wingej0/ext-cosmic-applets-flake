@@ -9,16 +9,16 @@
 }:
 rustPlatform.buildRustPackage {
   pname = "cosmic-ext-applet-logomenu";
-  version = "unstable-2026-09-03";
+  version = "unstable-2026-12-08";
 
   src = fetchFromGitHub {
     owner = "cosmic-utils";
     repo = "cosmic-ext-applet-logomenu";
-    rev = "41ab1aa280102c5c380b9457aa0ef8b20b6bdd51";
-    hash = "sha256-P/HaibYdzI6HgNyi1OBabP1WiZcJpUjQeIlcDgVd93Y=";
+    rev = "795cc67d769960a1e3c976f10fea1eb3c33a97ec";
+    hash = "sha256-Qxww0lC9fKiTB1jEH6LLnrlioXhYr6KYvQ/3U/X8ncs=";
   };
 
-  cargoHash = "sha256-SDBRHhneZ2y99Qzwc+QF87dOgjUFhA29kbxNIQsYh8k=";
+  cargoHash = "sha256-R1drmO/RVU6xskK5/Io6ceOPu0He1awFi+6MQP6C/+c=";
 
   nativeBuildInputs = [
     libcosmicAppHook
